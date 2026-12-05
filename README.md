@@ -99,6 +99,38 @@ Recent releases:
 
 - **A calm browser for the rest of the day.** Simple mode keeps to tabs, Reader, split screen and Ask AI. Full mode adds the workspaces rail, agents, the founder tools and a Developer panel. Dark mode for any site, screenshots, a programmable right-click menu, a command palette (⌘K or Ctrl+K) and keyboard shortcuts you can change.
 
+## Screenshots
+
+<p align="center"><img src="images/screenshots/01-chat-per-tab.jpg" alt="Stoic Browser in the Full interface: the workspaces rail and tab list on the left, a dashboard page in the middle, and that tab's agent chat open on the right with a plan, the browser tools it used and a table of results" width="100%"></p>
+<p align="center"><sub><b>Every tab has its own agent chat.</b> The Full interface, with the workspaces rail on the left and the active tab's chat open beside the page.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/02-browser-profiles.jpg" alt="Settings → Profiles with three browser profiles, the Founder profile open with its name, main email, colour, icon, notes and signed-in accounts" width="380"><br><sub><b>Browser profiles.</b> One identity per profile, with its own sign-ins and, if you want, its own proxy.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/03-import.jpg" alt="Settings → Import listing Chrome, Brave and Firefox profiles in a sortable table with checkboxes, counts of bookmarks, history, passwords and cookies, and when each was last used" width="380"><br><sub><b>Import.</b> Pick the browser profiles to bring over, with what each one holds counted before you start.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/04-saved-logins.jpg" alt="A Chrome profile opened in Settings → Import, on its Passwords tab: 36 saved logins for 31 sites with the passwords masked" width="380"><br><sub><b>Saved logins.</b> See the logins a profile holds before you import them; passwords are kept in the macOS Keychain or the Windows Credential Manager.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/05-agent-picker.jpg" alt="The agent picker over the chat, Which agent should help?, with Claude Code, Codex, Gemini CLI and OpenCode marked Ready and Cursor Agent needing its login command" width="380"><br><sub><b>Pick your agent.</b> Ask AI runs on a coding CLI you already have, and the picker shows which ones are ready on this machine.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/06-local-model.jpg" alt="Settings → Local model with a reachable Ollama server at 127.0.0.1:11434, the qwen2.5-coder:14b model kept warm, and local image generation settings" width="380"><br><sub><b>Local models.</b> Point the chat at a model server on your own machine, such as Ollama, and keep the model loaded between messages.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/07-agent-guardrails.jpg" alt="Settings → Agents for one workspace: the Read only, Browse and Full presets, allowed sites, the tool scope table, and rules such as Block form submits, Block downloads and Solve text CAPTCHAs" width="380"><br><sub><b>Guardrails.</b> Presets, the sites agents may act on, and rules for forms and downloads, enforced by the browser for each workspace.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/08-mcp-access.jpg" alt="Settings → MCP access serving two connections, Claude Code on the Operate preset and Cursor read only, above the new-connection form and the setup for each client" width="380"><br><sub><b>MCP access.</b> Each connection has a preset, the workspaces it may use, an expiry and a credential you can revoke.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/09-telegram.jpg" alt="Settings → Channels with a connected Telegram bot, its default agent and working folder, a pairing code button and a paired owner" width="380"><br><sub><b>Telegram.</b> Send tasks to the browser from your phone through your own bot; only the owners you pair get a reply.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/10-automations.jpg" alt="An automation called Stripe MRR daily set to run every day at 07:00, with three tasks of steps, the step types you can add, and the editor for its first step" width="380"><br><sub><b>Automations.</b> Record a chore once, edit its steps, and run it on a schedule in a hidden tab that uses the workspace's logins.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/11-command-center.jpg" alt="The command center for one product: a Needs attention list with Investigate buttons, metric cards, what changed since yesterday, recent runs and quick actions" width="380"><br><sub><b>Command center.</b> What needs you on one page, with Investigate next to each drop, alert and failed run.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/12-metric-alerts.jpg" alt="The metrics page with charts for MRR, reviews and new customers against visitors, an alert form for MRR, and a table of metrics with their source automation and health" width="380"><br><sub><b>Metrics and alerts.</b> Numbers read from your signed-in pages on a schedule, with an alert when one falls, rises or jumps.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/13-settings-general.jpg" alt="Settings → General with the Simple or Full interface choice, startup page, search engine, page zoom, default browser and tab sleeping" width="380"><br><sub><b>Simple or Full.</b> Choose the calm Simple interface or the Full one with workspaces and agents, and set startup, search and tab sleeping.</sub></td>
+  </tr>
+</table>
+
 ## Updates
 
 Stoic Browser updates itself. A few seconds after it opens, it reads `latest.json` from the latest published release, downloads the update for your system (`Stoic.Browser.app.tar.gz` on macOS, the setup `.exe` on Windows) and verifies its `.sig` signature before installing. **Settings → Updates** shows a badge when a new version is ready and says which step failed if one does.
