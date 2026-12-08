@@ -36,13 +36,13 @@ sign-in works and the download stays small.
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.11.1](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.11.1)**, released December 4, 2026.
+**Latest: [v1.12.1](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.1)**, released December 8, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon and Intel | [`Stoic.Browser_1.11.1_universal.dmg`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.11.1/Stoic.Browser_1.11.1_universal.dmg) | 45 MB |
-| Windows installer | [`Stoic.Browser_1.11.1_x64-setup.exe`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.11.1/Stoic.Browser_1.11.1_x64-setup.exe) | 17 MB |
-| Windows, MSI (managed installs) | [`Stoic.Browser_1.11.1_x64_en-US.msi`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.11.1/Stoic.Browser_1.11.1_x64_en-US.msi) | 23 MB |
+| macOS, Apple silicon and Intel | [`Stoic.Browser_1.12.1_universal.dmg`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.1/Stoic.Browser_1.12.1_universal.dmg) | 45 MB |
+| Windows installer | [`Stoic.Browser_1.12.1_x64-setup.exe`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.1/Stoic.Browser_1.12.1_x64-setup.exe) | 17 MB |
+| Windows, MSI (managed installs) | [`Stoic.Browser_1.12.1_x64_en-US.msi`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.1/Stoic.Browser_1.12.1_x64_en-US.msi) | 23 MB |
 <!-- /release:download -->
 
 - **macOS:** one download for Apple silicon and Intel Macs. Drag Stoic Browser to Applications and open it from there, so it can update itself.
@@ -54,19 +54,16 @@ sign-in works and the download stays small.
 Older versions are on the [Releases](https://github.com/stoicsoft/stoicbrowser-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.11.1
+## What's new in 1.12.1
 
-- **One StoicSoft MCP name.** Agents now reach Stoic Browser as `stoicsoft_stoicbrowser`, through the StoicSoft MCP gateway that ships inside the app. The tools and what each connection may do are unchanged.
-- **Existing entries move on their own.** Stoic Browser moves its `stoicbrowser` entries in Claude Code, Codex, Gemini CLI, Cursor, OpenCode, Claude Desktop, VS Code and the other catalog agents to the new name, backing up every file in `.stoicsoft/backups` in your home folder first. If the gateway can't run on a computer, the old entry stays.
-- **New agents without an app update.** Settings → MCP access lists agents from the signed StoicSoft agent catalog.
-- **Fixed:** MCP access showed the macOS location of Claude Desktop's settings file on Windows.
+- OpenCode chats run on OpenCode 2.
+- On OpenCode 2 the effort you pick goes along with the model you pick.
+- The browser tools reach OpenCode 2 when they are on, and the chat names the browser tool OpenCode 2 called, such as browser_goto with its address…
+- The chat's model picker lists OpenCode 2's models.
+- An OpenCode installed only as `opencode2`, the name the OpenCode 2 beta from npm installs, is found and treated as OpenCode 2.
+- When OpenCode stops with an error, the chat shows OpenCode's own message instead of just "OpenCode reported an error".
 
-Recent releases:
-
-- **1.10.0:** Chrome extensions in the workspaces you choose, on Windows, as an experimental option. A new **Keyboard shortcuts** page in Settings. MCP clients can drive up to six offscreen pages at once, run a whole task in one call with `browser_run_steps`, and get much shorter answers.
-- **1.9.0:** email for agents and automations: an address per site they sign up on, sign-in codes and links entered without the agent seeing them, rules that start work when mail arrives, and outgoing mail that waits for your approval.
-
-[Full release notes](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.11.1)
+[Full release notes](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.1)
 <!-- /release:notes -->
 
 ## Features
