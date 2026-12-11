@@ -36,13 +36,13 @@ sign-in works and the download stays small.
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.12.1](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.1)**, released December 8, 2026.
+**Latest: [v1.12.2](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.2)**, released December 11, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon and Intel | [`Stoic.Browser_1.12.1_universal.dmg`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.1/Stoic.Browser_1.12.1_universal.dmg) | 45 MB |
-| Windows installer | [`Stoic.Browser_1.12.1_x64-setup.exe`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.1/Stoic.Browser_1.12.1_x64-setup.exe) | 17 MB |
-| Windows, MSI (managed installs) | [`Stoic.Browser_1.12.1_x64_en-US.msi`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.1/Stoic.Browser_1.12.1_x64_en-US.msi) | 23 MB |
+| macOS, Apple silicon and Intel | [`Stoic.Browser_1.12.2_universal.dmg`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.2/Stoic.Browser_1.12.2_universal.dmg) | 45 MB |
+| Windows installer | [`Stoic.Browser_1.12.2_x64-setup.exe`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.2/Stoic.Browser_1.12.2_x64-setup.exe) | 17 MB |
+| Windows, MSI (managed installs) | [`Stoic.Browser_1.12.2_x64_en-US.msi`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.2/Stoic.Browser_1.12.2_x64_en-US.msi) | 23 MB |
 <!-- /release:download -->
 
 - **macOS:** one download for Apple silicon and Intel Macs. Drag Stoic Browser to Applications and open it from there, so it can update itself.
@@ -54,16 +54,15 @@ sign-in works and the download stays small.
 Older versions are on the [Releases](https://github.com/stoicsoft/stoicbrowser-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.12.1
+## What's new in 1.12.2
 
-- OpenCode chats run on OpenCode 2.
-- On OpenCode 2 the effort you pick goes along with the model you pick.
-- The browser tools reach OpenCode 2 when they are on, and the chat names the browser tool OpenCode 2 called, such as browser_goto with its address…
-- The chat's model picker lists OpenCode 2's models.
-- An OpenCode installed only as `opencode2`, the name the OpenCode 2 beta from npm installs, is found and treated as OpenCode 2.
-- When OpenCode stops with an error, the chat shows OpenCode's own message instead of just "OpenCode reported an error".
+- On macOS 15.4 and later, Settings → Extensions adds Chrome extensions from the Chrome Web Store and runs each one only in the workspaces you turn it…
+- An extension's popup opens under its toolbar button and sees the page on screen.
+- On macOS, as on Windows, toolbar badges don't update and side panels and right-click items don't show.
+- On macOS older than 15.4, Settings → Extensions says that extensions need macOS 15.4 or later and where to update macOS.
+- Fixed Stoic Browser closing on macOS when a page that an agent or an automation was using in the background opened a new window or a link meant for a…
 
-[Full release notes](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.1)
+[Full release notes](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.2)
 <!-- /release:notes -->
 
 ## Features
