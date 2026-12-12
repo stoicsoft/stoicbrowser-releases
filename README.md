@@ -36,13 +36,13 @@ sign-in works and the download stays small.
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.12.2](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.2)**, released December 11, 2026.
+**Latest: [v1.12.3](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.3)**, released December 12, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon and Intel | [`Stoic.Browser_1.12.2_universal.dmg`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.2/Stoic.Browser_1.12.2_universal.dmg) | 45 MB |
-| Windows installer | [`Stoic.Browser_1.12.2_x64-setup.exe`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.2/Stoic.Browser_1.12.2_x64-setup.exe) | 17 MB |
-| Windows, MSI (managed installs) | [`Stoic.Browser_1.12.2_x64_en-US.msi`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.2/Stoic.Browser_1.12.2_x64_en-US.msi) | 23 MB |
+| macOS, Apple silicon and Intel | [`Stoic.Browser_1.12.3_universal.dmg`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.3/Stoic.Browser_1.12.3_universal.dmg) | 45 MB |
+| Windows installer | [`Stoic.Browser_1.12.3_x64-setup.exe`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.3/Stoic.Browser_1.12.3_x64-setup.exe) | 17 MB |
+| Windows, MSI (managed installs) | [`Stoic.Browser_1.12.3_x64_en-US.msi`](https://github.com/stoicsoft/stoicbrowser-releases/releases/download/v1.12.3/Stoic.Browser_1.12.3_x64_en-US.msi) | 23 MB |
 <!-- /release:download -->
 
 - **macOS:** one download for Apple silicon and Intel Macs. Drag Stoic Browser to Applications and open it from there, so it can update itself.
@@ -54,15 +54,16 @@ sign-in works and the download stays small.
 Older versions are on the [Releases](https://github.com/stoicsoft/stoicbrowser-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.12.2
+## What's new in 1.12.3
 
-- On macOS 15.4 and later, Settings → Extensions adds Chrome extensions from the Chrome Web Store and runs each one only in the workspaces you turn it…
-- An extension's popup opens under its toolbar button and sees the page on screen.
-- On macOS, as on Windows, toolbar badges don't update and side panels and right-click items don't show.
-- On macOS older than 15.4, Settings → Extensions says that extensions need macOS 15.4 or later and where to update macOS.
-- Fixed Stoic Browser closing on macOS when a page that an agent or an automation was using in the background opened a new window or a link meant for a…
+- In the Simple interface, the Spaces list marks each space whose profile uses a proxy with a small pulsing dot, the country's flag and its code, such…
+- In the Full interface, the workspace rail shows the flag on the workspace's badge, in a softly pulsing ring.
+- Stoic Browser checks each saved proxy when it starts and whenever a profile's proxy changes.
+- When a proxy does not answer, its mark turns amber and stops pulsing, and hovering it says why.
+- On Windows the mark shows the country code without the flag.
+- MCP access has new tools for browser profiles.
 
-[Full release notes](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.2)
+[Full release notes](https://github.com/stoicsoft/stoicbrowser-releases/releases/tag/v1.12.3)
 <!-- /release:notes -->
 
 ## Features
